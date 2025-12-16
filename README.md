@@ -1,4 +1,3 @@
-
 # React CRUD App
 
 ![crud-app](https://user-images.githubusercontent.com/48409548/94567114-8aa5ea80-0284-11eb-99f6-87401b099848.png)
@@ -10,13 +9,6 @@
 - [SweetAlert2](https://sweetalert2.github.io)
 
 ## Development
-
-To get a local copy of the code, clone it using git:
-
-```
-git clone https://github.com/kabir-Ben/react-crud-app.git
-cd crud-app
-```
 
 Install dependencies:
 
@@ -40,9 +32,3 @@ and then you can open http://localhost:3000 to view it in the browser.
 | npm test      | Launches the test runner in the interactive watch mode.                 |
 | npm run build | Builds the app for production to the `build` folder.                    |
 | npm run eject | This command will remove the single build dependency from your project. |
-
-
-
-
-
-
